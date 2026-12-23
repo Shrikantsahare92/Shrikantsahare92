@@ -1,113 +1,65 @@
- <div align="center">
+## 🚀 Projects & Development Portfolio
 
-# Shrikant Sahare
+I enjoy building websites, exploring new technologies, and turning ideas into practical digital experiences.
 
-### Aspiring Software Engineer | Web Developer | Technology Enthusiast
+### 🌟 Featured Projects
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+Into+Reality;Exploring+AI+%26+Web+Development;Learning.+Building.+Growing." alt="Typing animation"/>
+\<table> \<tr> \<td width="50%">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shrikantsahare92.github.io/portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Shrikantsahare92)
+### 📚 LIBRAX
 
-</div>
+**Library Application**
 
----
+A web-based library application designed with a simple and user-friendly interface.
 
-## 👨‍💻 About Me
+**Tech Stack:** HTML, CSS, JavaScript
 
-Hi! I'm **Shrikant Sahare**, a Computer Science Engineering student at **Jhulelal Institute of Technology, Nagpur**.
+\</td> \<td width="50%">
 
-I'm passionate about software development, technology, and creating innovative digital solutions. I enjoy exploring new technologies, improving my programming skills, and working on practical projects.
+### 🌐 Personal Portfolio
 
-- 🎓 B.Tech in Computer Science Engineering.
-- 💻 Interested in Software and Web Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🌱 Learning through NxtWave / CCBP Academy 4.0.
-- 🚀 Building projects and gaining practical experience.
-- 🎯 Working towards becoming a skilled Software Engineer.
+**Developer Portfolio Website**
 
-## 🛠️ Tech Stack
+A personal website showcasing my education, skills, projects, experience, and certifications.
 
-**Programming & Web Development**
+**Tech Stack:** HTML, CSS, JavaScript
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+[🔗 Live Portfolio](https://shrikantsahare92.github.io/portfolio/)
 
-**Tools**
+\</td> \</tr> \<tr> \<td width="50%">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+### 🏫 Kindergarten School Website
 
-## 🚀 Featured Projects
+**Responsive School Website**
 
-### 📚 LIBRAX – Library Application
-A web-based library application with a user-friendly interface.
+A website presenting school information, activities, and important details.
 
-**Technologies:** HTML, CSS, JavaScript
+**Tech Stack:** HTML, CSS, JavaScript
 
-### 🌐 Personal Portfolio Website
-A personal website showcasing my introduction, skills, projects, experience, and achievements.
+[🔗 View Website](https://yashsawalakhe.github.io/KINDERGARDEN-LONARA/index.html)
 
-🔗 [Explore My Portfolio](https://shrikantsahare92.github.io/portfolio/)
+\</td> \<td width="50%">
 
-### 💡 Web Development Practice
-Building websites and experimenting with front-end technologies to improve my development skills.
+### 🤖 GenAI Frontend Studio
 
-## 🏆 Certifications & Achievements
+**Frontend Learning Collection**
 
-- 🥈 NPTEL – Ethics in Engineering Practices: Elite Silver (75/100).
-- 🏅 NPTEL – Corporate Social Responsibility: Elite.
-- 📜 NPTEL – Foundation of Managerial Effectiveness.
-- 💻 Hackblitz Season 3 – 16-Hour Hackathon Participant.
-- 🚀 TECHVERSE – Prakalp & Shikhar 2K26.
-- 🌐 Encypherist Portfolio Verse.
+A collection of 20 hands-on frontend projects exploring website layouts, dashboards, forms, and interactive interfaces.
 
-## 📊 GitHub Analytics
+**Tech Stack:** HTML, CSS, JavaScript, Generative AI
 
-<div align="center">
+[🔗 Explore Repository](https://github.com/Shrikantsahare92/GenAI-Frontend-Studio)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shrikantsahare92&show_icons=true&theme=tokyonight&hide_border=true" />
+\</td> \</tr> \</table>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrikantsahare92&layout=compact&theme=tokyonight&hide_border=true" />
+### 💡 Other Technical Interests
 
-<img src="https://streak-stats.demolab.com?user=Shrikantsahare92&theme=tokyonight&hide_border=true" />
-
-</div>
-
-## 🌱 Currently Exploring
-
-- Advanced Web Development
 - Artificial Intelligence
-- Machine Learning
-- Problem Solving
-- Software Development Practices
+- Data Quality Intelligence
+- AI-powered Study Tools
+- Automation and Web Technologies
 
-## 💭 Developer Mindset
-
-> "Great things are built through curiosity, consistency, creativity, and continuous learning."
-
-I believe every challenge is an opportunity to learn, improve, and build something meaningful.
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Shrikant_Sahare-181717?style=for-the-badge&logo=github)](https://github.com/Shrikantsahare92)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shrikantsahare92.github.io/portfolio/)
-
-</div>
+*Continuously learning, experimenting, and building new projects.*
 
 ---
 
-<div align="center">
-
-### Thanks for visiting my profile! ⭐
-
-**Keep Learning. Keep Building. Keep Growing. 🚀**
-
-</div>
